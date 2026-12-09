@@ -26,6 +26,8 @@ safe-outputs:
       - site/content/github-info.md
     max: 1
     draft: false
+    reviewers:
+      - mona
 ---
 
 # Update GitHub Info
