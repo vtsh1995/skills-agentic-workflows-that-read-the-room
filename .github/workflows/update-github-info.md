@@ -45,6 +45,6 @@ duplicate an item already covered on the page.
 If sources cannot be fetched or the required files cannot be read, use
 `report_incomplete` and explain what is unavailable. If there are no worthwhile
 new updates, use `noop` with a brief reason. When the page changes, use
-`create-pull-request` to open one PR containing only
-`site/content/github-info.md`, with a concise summary for Mona to review. Never
-write directly to the default branch.
+`create-pull-request` to open a pull request for Mona
+to review, containing only `site/content/github-info.md`, with a concise
+summary. Never write directly to the default branch.
