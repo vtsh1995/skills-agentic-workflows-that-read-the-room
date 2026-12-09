@@ -14,6 +14,7 @@ network:
     - github.blog
     - blog.github.com
     - github.com
+    - awesome-copilot.github.com
 engine:
   id: copilot
   copilot-sdk: true
@@ -34,7 +35,8 @@ safe-outputs:
 
 Read `notes/mona-notes.md` and `site/content/github-info.md`. Fetch both
 https://github.blog/latest/ and https://github.blog/changelog/ for current,
-official source material.
+official source material. Also web fetch
+https://awesome-copilot.github.com/workflows/ for Awesome Copilot workflows.
 
 Select only timely items that help developers learn GitHub faster. Update
 `site/content/github-info.md` in its existing style with short, practical
